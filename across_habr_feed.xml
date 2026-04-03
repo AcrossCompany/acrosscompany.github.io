@@ -3,7 +3,7 @@
 	<shop>
 		<name>Across Courses Feed</name>
 		<company>Across</company>
-		<url>https://acrosscompany.ru</url>
+		<url>https://acrosscompany.ru/</url>
 		<currencies>
 			<currency id="RUB" rate="1"/>
 		</currencies>
@@ -13,7 +13,7 @@
 				<name>
 Бесплатный прямой эфир «Как разработчику найти работу в Германии»
 </name>
-				<url>https://acrosscompany.ru/#free?utm_source=habr_career</url>
+				<url>https://acrosscompany.ru//networking-club?utm_source=habr_career</url>
 				<price>0</price>
 				<oldprice>0</oldprice>
 				<currencyId>RUB</currencyId>
